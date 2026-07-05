@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (large, do not commit)
+dataset/*
+!dataset/.gitkeep
+
+# Trained models (large binary files)
+models/*.h5
+models/*.keras
+models/*.weights.h5
+!models/.gitkeep
+
+# Outputs (generated artifacts)
+outputs/*
+!outputs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Kaggle credentials - NEVER commit this
+kaggle.json
